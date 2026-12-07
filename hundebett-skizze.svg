@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Arial, sans-serif">
+  <rect width="800" height="520" fill="#f4efe8"/>
+  <text x="400" y="45" text-anchor="middle" font-size="26" font-weight="bold" fill="#3a3a3a">Orthopädisches Hundebett – Skizze</text>
+  <!-- Schatten -->
+  <ellipse cx="400" cy="420" rx="300" ry="28" fill="#d8cfc3"/>
+  <!-- Basis (Memory Foam) -->
+  <rect x="110" y="300" width="580" height="110" rx="26" fill="#e9e4dc" stroke="#b9b1a6" stroke-width="3"/>
+  <!-- Schichten sichtbar -->
+  <rect x="130" y="340" width="540" height="22" fill="#f6e7a8" opacity="0.9"/>
+  <rect x="130" y="362" width="540" height="30" fill="#cfd8dc"/>
+  <!-- Bezug-Liegefläche -->
+  <rect x="110" y="280" width="580" height="50" rx="22" fill="#8d8478"/>
+  <!-- Polsterrand (Kopfstütze) -->
+  <path d="M110 300 Q110 190 200 190 L600 190 Q690 190 690 300 L640 300 Q640 240 590 240 L210 240 Q160 240 160 300 Z" fill="#6f665b"/>
+  <!-- Reißverschluss -->
+  <line x1="140" y1="402" x2="660" y2="402" stroke="#555" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Hund (vereinfacht) -->
+  <ellipse cx="400" cy="270" rx="140" ry="40" fill="#c58b4e"/>
+  <circle cx="530" cy="248" r="38" fill="#c58b4e"/>
+  <ellipse cx="548" cy="225" rx="14" ry="26" fill="#9b6a37" transform="rotate(25 548 225)"/>
+  <path d="M520 250 q8 6 16 0" stroke="#3a2a1a" stroke-width="3" fill="none"/>
+  <circle cx="560" cy="258" r="5" fill="#3a2a1a"/>
+  <text x="575" y="215" font-size="22" fill="#6b6b6b">z z</text>
+  <!-- Beschriftungen -->
+  <g font-size="15" fill="#333">
+    <line x1="690" y1="215" x2="740" y2="150" stroke="#333"/>
+    <text x="640" y="140">Polsterrand als Kopfstütze</text>
+    <line x1="130" y1="351" x2="60" y2="470" stroke="#333"/>
+    <text x="20" y="490">Memory-Foam-Schicht</text>
+    <line x1="300" y1="377" x2="290" y2="470" stroke="#333"/>
+    <text x="220" y="490">Stützschaum (hohe Dichte)</text>
+    <line x1="520" y1="402" x2="560" y2="470" stroke="#333"/>
+    <text x="480" y="490">Abnehmbarer, waschbarer Bezug</text>
+    <text x="20" y="510" font-size="13" fill="#777">Rutschfeste, wasserabweisende Unterseite · Größen S–XL</text>
+  </g>
+</svg>
